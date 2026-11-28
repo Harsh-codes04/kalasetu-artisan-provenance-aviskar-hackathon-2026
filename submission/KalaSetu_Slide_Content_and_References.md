@@ -5,7 +5,11 @@
 **Track:** Authentication and Traceability of Genuine Artisan Products  
 **Project Name:** KalaSetu (कलासेतु)  
 **Tagline:** Preserving Craft. Protecting Originality. Building Trust.  
-**Team Name:** Harsh-codes04 & Innovators  
+**Team Name:** TECH TITANS  
+**Solo Developer & Project Lead:** Harsh Rajaram Chendake  
+**Academic Qualification:** BCA (Completed) | MCA (Pursuing)  
+**Email:** harshchendake143@gmail.com  
+**Contact Number:** +91 9529494028  
 **Official Live App:** [https://kalasetu-artisan-provenance.vercel.app/](https://kalasetu-artisan-provenance.vercel.app/)  
 **GitHub Repository:** [https://github.com/Harsh-codes04/kalasetu-artisan-provenance-aviskar-hackathon-2026](https://github.com/Harsh-codes04/kalasetu-artisan-provenance-aviskar-hackathon-2026)  
 **Supporting Documents & Video Drive:** [https://drive.google.com/drive/folders/1xrOQOmY5cEKDeeTe2rekZFUHut9T_pEQ?usp=sharing](https://drive.google.com/drive/folders/1xrOQOmY5cEKDeeTe2rekZFUHut9T_pEQ?usp=sharing)  
@@ -17,8 +21,11 @@
 - **Official Header:** `AVISHKAAR – SEASON 4`
 - **Project Title:** **KalaSetu (कलासेतु)**
 - **Problem Statement Track:** Authentication and Traceability of Genuine Artisan Products
-- **Tagline:** *Preserving Craft. Protecting Originality. Building Trust.*
-- **Team Name:** `Harsh-codes04 & Innovators`
+- **Tagline:** *"Preserving Craft. Protecting Originality. Building Trust."*
+- **Team Name:** `TECH TITANS`
+- **Solo Developer & Project Lead:** `Harsh Rajaram Chendake`
+- **Academic Qualification:** BCA (Completed) | MCA (Pursuing)
+- **Contact:** harshchendake143@gmail.com | +91 9529494028
 - **Visual Branding:** Preserved official Avishkaar turtle mascot and dark navy/cyan heritage theme (`#07152B`, `#00C7D4`, `#D4AF37`).
 - **Core Technical Highlights:**
   - Zero-Gas Cryptographic Digital Product Passports (DPP)
@@ -213,12 +220,23 @@ Four sequential development milestones:
 
 ## SLIDE 8 / 09 — MEET THE TEAM
 
-| Member Name | Role & Responsibility | Department & Academic Year | Core Hackathon Contribution |
-| :--- | :--- | :--- | :--- |
-| **HARSH CHENDAKE** | Project Lead & Full-Stack Architect | B.Tech Computer Science (Final Year) | System Architecture, Supabase PostgreSQL RLS schema, WebCrypto Cryptographic Engine, Verify Portal |
-| **SURAJ PATIL** | Frontend & UI/UX Development | B.Tech Computer Engineering (Final Year) | Dark Gold Heritage Design System, Camera QR Scanner, Responsive Mobile Views, State Management |
-| **ANANYA DESHMUKH** | Cryptography & Security Engineer | B.Tech Information Technology (Final Year) | ECDSA P-256 Asymmetric Keypairs, SHA-256 Linear Provenance Hash-Chaining, Adversarial Tamper Auditing |
-| **ROHAN JADHAV** | Research, Testing & Documentation | B.Tech Artificial Intelligence (Pre-Final Year) | GI Registry Analysis, Forensic Visual Metrics Research, User Scenarios, Hackathon Documentation |
+### Solo Developer & Project Lead Profile
+
+- **Developer Name:** **HARSH RAJARAM CHENDAKE**
+- **Team Name:** **TECH TITANS**
+- **Role:** Solo Developer & Project Lead
+- **Academic Qualifications:** **BCA (Completed) | MCA (Pursuing)**
+- **Email:** harshchendake143@gmail.com
+- **Contact Number:** +91 9529494028
+
+### 100% Independent End-to-End Execution Pillars:
+1. **System Architecture & UI/UX Design:** Conceived, planned, and implemented the full responsive Dark Gold Heritage Design System in React 19, TypeScript, and Tailwind CSS.
+2. **Cryptographic Engine:** Implemented client-side W3C WebCrypto ECDSA P-256 asymmetric digital signatures and sequential 5-stage SHA-256 linear hash-chains.
+3. **Backend & Database Security:** Architected Supabase PostgreSQL schema with 5 relational tables and strict Row Level Security (RLS) policies.
+4. **Point-of-Sale Verification & QR Scanner:** Built real-time QR generation and live webcam QR scanning using `jsQR` with client IndexedDB offline support.
+5. **Security Auditing, Testing & Presentation:** Executed adversarial tampering verification tests, authority-driven revocation workflows, production deployment on Vercel, and technical pitch deck authoring.
+
+*(Note: The entire KalaSetu project was independently conceived, designed, developed, and delivered by Harsh Rajaram Chendake).*
 
 ---
 
@@ -230,6 +248,13 @@ Four sequential development milestones:
 Preserving Craft. Protecting Originality. Building Trust.
 ```
 
+- **Project:** KalaSetu (कलासेतु)
+- **Team:** TECH TITANS
+- **Solo Developer & Project Lead:** Harsh Rajaram Chendake
+- **Email:** `harshchendake143@gmail.com`
+- **Contact Number:** `+91 9529494028`
+- **Hackathon:** Avishkaar Season 4
+
 ### Mandatory Official Submission Links:
 1. 🌐 **Live Deployed Web Application (Vercel):**  
    [https://kalasetu-artisan-provenance.vercel.app/](https://kalasetu-artisan-provenance.vercel.app/)
@@ -237,10 +262,6 @@ Preserving Craft. Protecting Originality. Building Trust.
    [https://github.com/Harsh-codes04/kalasetu-artisan-provenance-aviskar-hackathon-2026](https://github.com/Harsh-codes04/kalasetu-artisan-provenance-aviskar-hackathon-2026)
 3. 📁 **Google Drive Supporting Documents & Evidence:**  
    [https://drive.google.com/drive/folders/1xrOQOmY5cEKDeeTe2rekZFUHut9T_pEQ?usp=sharing](https://drive.google.com/drive/folders/1xrOQOmY5cEKDeeTe2rekZFUHut9T_pEQ?usp=sharing)
-4. 🎥 **Hindi Project Explanation & Video Demonstration:**  
-   [https://drive.google.com/drive/folders/1xrOQOmY5cEKDeeTe2rekZFUHut9T_pEQ?usp=sharing](https://drive.google.com/drive/folders/1xrOQOmY5cEKDeeTe2rekZFUHut9T_pEQ?usp=sharing)
-
-**Team Contact Information:**  
-- **Email:** `harshchendake143@gmail.com`  
-- **Phone:** `+91 98765 43210`  
-- **Event:** Avishkaar Season 4 Hackathon  
+4. 🎥 **Hindi Project Explanation Video (Drive Folder Access):**  
+   [https://drive.google.com/drive/folders/1xrOQOmY5cEKDeeTe2rekZFUHut9T_pEQ?usp=sharing](https://drive.google.com/drive/folders/1xrOQOmY5cEKDeeTe2rekZFUHut9T_pEQ?usp=sharing)  
+   *(Note: Direct video file upload in progress on Drive. The link above provides direct folder access).*
